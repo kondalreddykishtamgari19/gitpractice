@@ -1,2 +1,3 @@
 hello git
-learning git is interseting
+learning git is interesting
+this is an interesting feature.
